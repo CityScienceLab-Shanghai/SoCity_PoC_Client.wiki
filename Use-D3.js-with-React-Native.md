@@ -1,4 +1,3 @@
-## Use D3.js with React Native
 [D3.js](https://d3js.org/) is an excellent JavaScript library for visualizing data. However, it could be quite confusing for developers to integrate it within the context of a React.js. In our SoCity dApp, a donut chart showing personal commute data need to be added on the Performance screen by using D3.js. This wiki contains the useful tips to do so. 
 
 1. Understand [React's state and lifecycle ](https://reactjs.org/docs/state-and-lifecycle.html). In this scenario, we write the chart as Child component and then import Child to Parent Component. So developers need to get a better understanding about react's state and lifecycle to do so. 
